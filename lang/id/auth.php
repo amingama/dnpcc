@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'login' => 'Masuk',
+    'username' => 'Nama Pengguna (Username)',
+    'username_placeholder' => 'Masukkan username Anda',
+    'password' => 'Kata Sandi (Password)',
+    'password_placeholder' => 'Masukkan kata sandi Anda',
+    'remember_me' => 'Ingat saya',
+    'forgot_password' => 'Lupa Kata Sandi?',
+    'btn_login' => 'Masuk ke Sistem',
+    'logout' => 'Keluar (Logout)',
+    'password_recovery' => 'Pemulihan Kata Sandi',
+    'recovery_contact' => 'Kontak Administrator Sistem DNPCC',
+    'recovery_policy' => 'Sesuai kebijakan keamanan Kementerian Dalam Negeri, pengaturan ulang kata sandi harus melalui verifikasi resmi oleh Superadministrator Sistem DNPCC Nasional.',
+    'address' => 'Alamat',
+    'address_val' => 'Vila Verde, Dili, Timor-Leste',
+    'email_support' => 'Email Dukungan',
+    'phone' => 'Telepon',
+    'close' => 'Tutup',
+    'failed' => 'Kredensial tersebut tidak cocok dengan data kami.',
+    'password_incorrect' => 'Kata sandi yang dimasukkan salah.',
+    'throttle' => 'Terlalu banyak percobaan masuk. Silakan coba lagi dalam :seconds detik.',
+    'profile' => 'Profil & Kata Sandi',
+    'profile_edit' => 'Ubah Profil & Kata Sandi',
+];

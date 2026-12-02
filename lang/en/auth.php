@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'login' => 'Login',
+    'username' => 'Username',
+    'username_placeholder' => 'Enter your username',
+    'password' => 'Password',
+    'password_placeholder' => 'Enter your password',
+    'remember_me' => 'Remember me',
+    'forgot_password' => 'Forgot Password?',
+    'btn_login' => 'Sign In to System',
+    'logout' => 'Logout (Sign Out)',
+    'password_recovery' => 'Password Recovery',
+    'recovery_contact' => 'Contact DNPCC System Administrator',
+    'recovery_policy' => 'According to Ministry of the Interior security policy, password resets must be verified officially through the National DNPCC System Superadministrator.',
+    'address' => 'Address',
+    'address_val' => 'Vila Verde, Dili, Timor-Leste',
+    'email_support' => 'Support Email',
+    'phone' => 'Phone',
+    'close' => 'Close',
+    'failed' => 'These credentials do not match our records.',
+    'password_incorrect' => 'The provided password is incorrect.',
+    'throttle' => 'Too many login attempts. Please try again in :seconds seconds.',
+    'profile' => 'Profile & Password',
+    'profile_edit' => 'Edit Profile & Password',
+];

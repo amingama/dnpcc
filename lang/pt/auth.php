@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'login' => 'Iniciar Sessão',
+    'username' => 'Nome de Utilizador',
+    'username_placeholder' => 'Introduza o seu nome de utilizador',
+    'password' => 'Palavra-passe',
+    'password_placeholder' => 'Introduza a sua palavra-passe',
+    'remember_me' => 'Lembrar-me',
+    'forgot_password' => 'Esqueceu-se da Palavra-passe?',
+    'btn_login' => 'Entrar no Sistema',
+    'logout' => 'Sair (Terminar Sessão)',
+    'password_recovery' => 'Recuperação de Palavra-passe',
+    'recovery_contact' => 'Contactar Administrador do Sistema DNPCC',
+    'recovery_policy' => 'De acordo com a política de segurança do Ministério do Interior, a redefinição de palavra-passe deve ser verificada oficialmente através do Superadministrador do Sistema DNPCC Nacional.',
+    'address' => 'Endereço',
+    'address_val' => 'Vila Verde, Díli, Timor-Leste',
+    'email_support' => 'Email de Apoio',
+    'phone' => 'Telefone',
+    'close' => 'Fechar',
+    'failed' => 'Estas credenciais não correspondem aos nossos registos.',
+    'password_incorrect' => 'A palavra-passe fornecida está incorreta.',
+    'throttle' => 'Demasiadas tentativas de início de sessão. Por favor, tente novamente em :seconds segundos.',
+    'profile' => 'Perfil & Palavra-passe',
+    'profile_edit' => 'Editar Perfil & Palavra-passe',
+];

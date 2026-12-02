@@ -1,0 +1,11 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Allow access only to public/ directory
+    RewriteRule ^public(/.*)?$ - [L]
+
+    # Return 404 Not Found for root directory (/dnpcc/) and all non-public directories/files
+    RewriteRule ^ - [R=404,L]
+</IfModule>

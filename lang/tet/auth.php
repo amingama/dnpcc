@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'login' => 'Login',
+    'username' => 'Username',
+    'username_placeholder' => 'Hatama username Ita-boot nian',
+    'password' => 'Password',
+    'password_placeholder' => 'Hatama password Ita-boot nian',
+    'remember_me' => 'Lembra ha\'u',
+    'forgot_password' => 'Haluhan Password?',
+    'btn_login' => 'Tama ba Sistema',
+    'logout' => 'Logout (Sai)',
+    'password_recovery' => 'Rekuperasaun Password',
+    'recovery_contact' => 'Kontaktu Administradór Sistema DNPCC',
+    'recovery_policy' => 'Tuir polítika seguransa Ministério do Interior, reset password tenke halo liuhusi verifikasaun ofisiál husi Superadministradór Sistema DNPCC Nasionál.',
+    'address' => 'Enderesu',
+    'address_val' => 'Vila Verde, Díli, Timor-Leste',
+    'email_support' => 'Email Suporte',
+    'phone' => 'Telefone',
+    'close' => 'Taka',
+    'failed' => 'Kredensiál hirak ne\'e la loos tuir ami-nia rejistu.',
+    'password_incorrect' => 'Password ne\'ebé hatama sala.',
+    'throttle' => 'Koko tama barak liu. Favor hein segundu :seconds molok koko fali.',
+    'profile' => 'Perfil & Password',
+    'profile_edit' => 'Edit Profile & Password',
+];
